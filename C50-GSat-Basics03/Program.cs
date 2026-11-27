@@ -1,5 +1,6 @@
 ﻿using System.Drawing;
 using System.Security.Cryptography;
+using System.Text;
 using System.Threading.Channels;
 
 namespace C50_GSat_Basics03
@@ -18,9 +19,18 @@ namespace C50_GSat_Basics03
 
             #region Question 2
             // 2-Declare two separate string variables, both set to the literal "Clean Code". Use ReferenceEquals() to check if they point to the same object in memory.
-            string text1 = "Clean Code";
-            string text2 = "Clean Code";
-            Console.WriteLine(object.ReferenceEquals(text1,text2));
+            //string text1 = "Clean Code";
+            //string text2 = "Clean Code";
+            //Console.WriteLine(object.ReferenceEquals(text1,text2));
+            #endregion
+
+            #region Question 3
+            // 3-Create a StringBuilder, Append() the text "Book List", then Append() " - Updated" onto the same object.Print the final result.
+            StringBuilder sb = new StringBuilder();
+            sb.Append("Book List");
+            sb.Append(" - Updated");
+            Console.WriteLine(sb);
+
             #endregion
         }
     }
