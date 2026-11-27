@@ -50,10 +50,18 @@ namespace C50_GSat_Basics03
 
             #region Question 6
             // 6-Build the same sentence as above, but using string interpolation ($"...").
+            //string bookTitle = "Clean Code";
+            //int bookPages = 464;
+            //string interpolation = $"Book: {bookTitle} , Pages: {bookPages}";
+            //Console.WriteLine(interpolation);
+            #endregion
+
+            #region Question 7
+            // 7-Build the same sentence again, but using string.Format().
             string bookTitle = "Clean Code";
             int bookPages = 464;
-            string interpolation = $"Book: {bookTitle} , Pages: {bookPages}";
-            Console.WriteLine(interpolation);
+            string format = string.Format("Book: {0}, Pages: {1}", bookTitle, bookPages);
+            Console.WriteLine(format);
             #endregion
         }
     }
