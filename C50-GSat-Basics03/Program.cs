@@ -1,4 +1,5 @@
 ﻿using System.Drawing;
+using System.Runtime.Intrinsics.X86;
 using System.Security.Cryptography;
 using System.Text;
 using System.Threading.Channels;
@@ -165,16 +166,32 @@ namespace C50_GSat_Basics03
 
             #region Question 17
             //17-Using the same books array, print every title except "The Pragmatic Programmer" (skip it with continue, don't stop the loop).
-            string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
-            foreach (string book in books)
+            //string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+            //foreach (string book in books)
+            //{
+            //    if (book == "The Pragmatic Programmer")
+            //    {
+            //        continue;
+            //    }
+            //    Console.WriteLine(book);
+            //}
+            #endregion
+
+            #region Question 18
+            //18-Write a method PrintFirstBook() that prints the first book in the books array. If the array is empty, use return to exit the method early instead of printing anything. 
+           string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+             void PrintFirstBook()
             {
-                if (book == "The Pragmatic Programmer")
+                if (books.Length == 0)
                 {
-                    continue;
+                    return;
                 }
-                Console.WriteLine(book);
+                Console.WriteLine(books[0]);
             }
+            PrintFirstBook();
+
             #endregion
         }
+       
     }
 }
