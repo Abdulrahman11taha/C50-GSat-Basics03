@@ -35,9 +35,17 @@ namespace C50_GSat_Basics03
 
             #region Question 4
             // 4-Using the StringBuilder from the question above, use Replace() to change "Book List" into "Library". Print the result.
-            StringBuilder UpdatedList = new StringBuilder("Book List - Updated");
-            UpdatedList.Replace("Book List" , "Library");
-            Console.WriteLine(UpdatedList);
+            //StringBuilder UpdatedList = new StringBuilder("Book List - Updated");
+            //UpdatedList.Replace("Book List" , "Library");
+            //Console.WriteLine(UpdatedList);
+            #endregion
+
+            #region Question 5
+            // 5-Given string title = "Clean Code"; and int pages = 464;, build the sentence "Book: Clean Code, Pages: 464" using the + operator.
+            string bookTitle = "Clean Code";
+            int bookPages = 464; 
+            string concat = "Book: " + bookTitle + ", Pages: " + bookPages;
+            Console.WriteLine(concat);
             #endregion
         }
     }
