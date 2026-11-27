@@ -58,10 +58,23 @@ namespace C50_GSat_Basics03
 
             #region Question 7
             // 7-Build the same sentence again, but using string.Format().
-            string bookTitle = "Clean Code";
-            int bookPages = 464;
-            string format = string.Format("Book: {0}, Pages: {1}", bookTitle, bookPages);
-            Console.WriteLine(format);
+            //string bookTitle = "Clean Code";
+            //int bookPages = 464;
+            //string format = string.Format("Book: {0}, Pages: {1}", bookTitle, bookPages);
+            //Console.WriteLine(format);
+            #endregion
+
+            #region Question 8
+            // 8-Given int pages = 464;, write an if / else statement that prints "Long Book" if pages is greater than 300, otherwise prints "Short Book".
+            int pages = 464;
+            if (pages > 300)
+            {
+                Console.WriteLine("Long Book");
+            }
+            else
+            {
+                Console.WriteLine("Short Book");
+            }
             #endregion
         }
     }
